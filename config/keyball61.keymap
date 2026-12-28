@@ -28,9 +28,11 @@
 
 / {
     macros {
-        // Accented vowels via Compose key (Menu) + grave + letter.
-        // Requires: Linux → setxkbmap -option compose:menu
-        //           Windows → WinCompose configured with Menu key
+        // Accented vowels via the Colemak dead grave: AltGr+R, then the letter.
+        // Requires only the Colemak layout in the OS, no WinCompose or compose key:
+        //   Linux   → "English (Colemak)"
+        //   Windows → Colemak
+        // The OS applies Colemak, so Colemak R is the physical S key: RA(S)
         // Colemak remapping: physical K=e, L=i, ;=o, A=a, I=u
 
         e: e_grave {
@@ -38,7 +40,7 @@
             #binding-cells = <0>;
             wait-ms = <30>;
             tap-ms = <30>;
-            bindings = <&kp K_APP &kp GRAVE &kp K>;
+            bindings = <&kp RA(S) &kp K>;
             label = "E_GRAVE";
         };
 
@@ -47,7 +49,7 @@
             #binding-cells = <0>;
             wait-ms = <30>;
             tap-ms = <30>;
-            bindings = <&kp K_APP &kp GRAVE &kp L>;
+            bindings = <&kp RA(S) &kp L>;
             label = "I_GRAVE";
         };
 
@@ -56,7 +58,7 @@
             #binding-cells = <0>;
             wait-ms = <30>;
             tap-ms = <30>;
-            bindings = <&kp K_APP &kp GRAVE &kp SEMI>;
+            bindings = <&kp RA(S) &kp SEMI>;
             label = "O_GRAVE";
         };
 
@@ -65,7 +67,7 @@
             #binding-cells = <0>;
             wait-ms = <30>;
             tap-ms = <30>;
-            bindings = <&kp K_APP &kp GRAVE &kp A>;
+            bindings = <&kp RA(S) &kp A>;
             label = "A_GRAVE";
         };
 
@@ -74,7 +76,7 @@
             #binding-cells = <0>;
             wait-ms = <30>;
             tap-ms = <30>;
-            bindings = <&kp K_APP &kp GRAVE &kp I>;
+            bindings = <&kp RA(S) &kp I>;
             label = "U_GRAVE";
         };
     };
